@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEAR ZONE — Lab 6 JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">WEAR<br><span>ZONE</span></div>
+    <nav class="nav">
+      <a href="#home">Головна</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#cart">Кошик <span id="cartCount">0</span></a>
+      <a href="#account">Особистий кабінет</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Нова<br>колекція<br>2026</h1>
+        <p>Одяг для жінок, чоловіків та дітей</p>
+        <a href="#catalog" class="btn">Замовити зараз</a>
+      </div>
+      <img src="images/hero-collection.jpeg" alt="Нова колекція 2026" />
+    </section>
+
+    <section id="catalog" class="catalog">
+      <h2>Каталог товарів</h2>
+      <div class="search-row">
+        <input type="text" id="searchInput" placeholder="Пошук за назвою..." />
+        <button id="searchBtn">Пошук</button>
+      </div>
+
+      <div class="categories">
+        <button class="category active" data-category="all">Усі товари</button>
+        <button class="category" data-category="women">Жіночий одяг</button>
+        <button class="category" data-category="men">Чоловічий одяг</button>
+        <button class="category" data-category="kids">Дитячий одяг</button>
+      </div>
+
+      <h3>Популярні товари</h3>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="cart" class="cart-section">
+      <h2>Мій кошик</h2>
+      <div id="cartItems" class="cart-items">Кошик порожній</div>
+      <div class="cart-bottom">
+        <strong>Разом: <span id="totalPrice">0</span> грн</strong>
+        <button id="clearCart" class="btn secondary">Очистити кошик</button>
+        <button id="orderBtn" class="btn">Оформити замовлення</button>
+      </div>
+    </section>
+
+    <section id="account" class="account">
+      <h2>Особистий кабінет</h2>
+      <form id="loginForm">
+        <label>Логін</label>
+        <input type="text" id="login" placeholder="Введіть логін" required />
+        <label>Пароль</label>
+        <input type="password" id="password" placeholder="Введіть пароль" required />
+        <div class="form-buttons">
+          <button type="submit" class="btn">Увійти</button>
+          <button type="button" id="registerBtn" class="btn secondary">Зареєструватися</button>
+        </div>
+      </form>
+      <p id="loginMessage"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>WearZone@gmail.com</span>
+    <span>+38 (066) 617-63-79</span>
+    <span>м. Київ, вул. Хрещатик, 10</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
